@@ -1,0 +1,8 @@
+name = "zhiling-workspace-api"
+main = "worker.js"
+compatibility_date = "2026-07-11"
+
+[[d1_databases]]
+binding = "ZHILING_DB"
+database_name = "zhiling-workspace"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
